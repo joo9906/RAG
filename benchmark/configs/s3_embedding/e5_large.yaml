@@ -1,0 +1,5 @@
+name: s3_e5_large
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever: {name: dense, params: {model: intfloat/multilingual-e5-large, query_prefix: "query: ", passage_prefix: "passage: "}}

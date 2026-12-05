@@ -1,0 +1,6 @@
+# docker compose up -d 로 Nori 가 깔린 ES 를 먼저 띄운다
+name: s2_es_nori
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever: {name: es_bm25, params: {url: "http://localhost:9200", decompound_mode: mixed}}

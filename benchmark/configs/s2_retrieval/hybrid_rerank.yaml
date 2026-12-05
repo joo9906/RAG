@@ -1,0 +1,15 @@
+name: s2_hybrid_rerank
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever:
+  name: rerank
+  params:
+    model: BAAI/bge-reranker-v2-m3
+    depth: 30
+    base:
+      name: hybrid
+      params:
+        retrievers:
+          - {name: bm25, params: {tokenizer: kiwi}}
+          - {name: dense, params: {model: BAAI/bge-m3}}

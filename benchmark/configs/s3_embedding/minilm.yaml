@@ -1,0 +1,5 @@
+name: s3_minilm
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever: {name: dense, params: {model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2, query_prefix: "", passage_prefix: ""}}

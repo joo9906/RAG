@@ -1,0 +1,5 @@
+name: s1_semantic
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: semantic, params: {model: BAAI/bge-m3, percentile: 90, max_chars: 1000}}
+retriever: {name: bm25, params: {tokenizer: bigram}}

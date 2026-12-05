@@ -1,0 +1,5 @@
+name: s3_kure
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever: {name: dense, params: {model: nlpai-lab/KURE-v1, query_prefix: "", passage_prefix: ""}}

@@ -1,0 +1,12 @@
+# 생성까지 평가 (LLM 비용 발생). 검색 단계 최고안을 넣어 돌린다.
+name: gen_best
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever:
+  name: hybrid
+  params:
+    retrievers:
+      - {name: bm25, params: {tokenizer: kiwi}}
+      - {name: dense, params: {model: BAAI/bge-m3}}
+generate: {enabled: true, top_k: 5, judge: true}

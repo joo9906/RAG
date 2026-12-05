@@ -1,0 +1,5 @@
+name: s2_bm25_kiwi
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever: {name: bm25, params: {tokenizer: kiwi}}

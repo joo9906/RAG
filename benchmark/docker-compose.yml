@@ -1,0 +1,15 @@
+# Nori 형태소 분석기가 설치된 Elasticsearch (es_bm25 검색기용)
+services:
+  es:
+    build: ./es
+    container_name: ragbench-es
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g
+    ports:
+      - "9200:9200"
+    volumes:
+      - es_data:/usr/share/elasticsearch/data
+volumes:
+  es_data:

@@ -1,0 +1,6 @@
+name: sample_article_bm25
+laws: data/sample/laws.jsonl
+qa: data/sample/qa.jsonl
+chunker: {name: article, params: {level: article}}
+retriever: {name: bm25, params: {tokenizer: bigram}}
+ks: [1, 3, 5]

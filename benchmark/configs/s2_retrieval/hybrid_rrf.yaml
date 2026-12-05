@@ -1,0 +1,11 @@
+name: s2_hybrid_rrf
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever:
+  name: hybrid
+  params:
+    rank_constant: 60
+    retrievers:
+      - {name: bm25, params: {tokenizer: kiwi}}
+      - {name: dense, params: {model: BAAI/bge-m3}}

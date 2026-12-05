@@ -1,0 +1,5 @@
+name: s3_bge_m3
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: article, params: {level: article, max_chars: 1500}}
+retriever: {name: dense, params: {model: BAAI/bge-m3, query_prefix: "", passage_prefix: ""}}

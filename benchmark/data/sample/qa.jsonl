@@ -1,0 +1,8 @@
+{"qid": "s1", "question": "전자금융사고가 나면 며칠 안에 보고해야 하나요?", "gold": ["샘플전자금융법:제5조"], "qtype": "simple", "answer": "사고 발생일부터 5영업일 이내에 감독기관에 보고해야 한다.", "verified": true, "source": "human"}
+{"qid": "s2", "question": "접근매체에는 어떤 것들이 포함되나요?", "gold": ["샘플전자금융법:제2조"], "qtype": "simple", "answer": "카드, 인증서, 비밀번호가 포함된다.", "verified": true, "source": "human"}
+{"qid": "c1", "question": "카드를 잃어버렸으면 뭘 해야 돼요?", "gold": ["샘플전자금융법:제3조:2"], "qtype": "colloquial", "answer": "지체 없이 금융회사에 분실 사실을 알려야 한다.", "verified": true, "source": "human"}
+{"qid": "c2", "question": "누가 제 카드를 복제해서 돈이 빠져나갔어요. 누가 물어주나요?", "gold": ["샘플전자금융법:제4조:1"], "qtype": "colloquial", "answer": "위조·변조 사고로 인한 손해는 금융회사가 배상한다.", "verified": true, "source": "human"}
+{"qid": "e1", "question": "카드를 남에게 빌려줬어도 은행이 전부 책임지는 경우가 있나요?", "gold": ["샘플전자금융법:제4조:2"], "qtype": "exception", "answer": "금융회사가 보안 절차를 충분히 갖추지 않았다면 이용자에게 부담시킬 수 없다.", "verified": true, "source": "human"}
+{"qid": "m1", "question": "사고 보고를 안 한 금융회사는 어떤 제재를 받고, 보고 기한은 언제인가요?", "gold": ["샘플전자금융법:제6조:1", "샘플전자금융법:제5조"], "qtype": "multihop", "answer": "5영업일 이내에 보고해야 하며, 하지 않으면 1천만원 이하의 과태료를 받는다.", "verified": true, "source": "human"}
+{"qid": "m2", "question": "인증서를 친구에게 빌려준 뒤 사고가 나면 손해는 누가 지나요?", "gold": ["샘플전자금융법:제4조:2", "샘플전자금융법:제3조"], "qtype": "multihop", "answer": "대여 금지를 위반했으므로 금융회사는 책임의 전부 또는 일부를 이용자에게 부담시킬 수 있다.", "verified": true, "source": "human"}
+{"qid": "u1", "question": "전자금융업 등록에 필요한 최소 자본금은 얼마인가요?", "gold": [], "qtype": "unanswerable", "answer": "답할 수 없음", "verified": true, "source": "human"}

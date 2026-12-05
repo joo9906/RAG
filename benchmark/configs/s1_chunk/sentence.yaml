@@ -1,0 +1,7 @@
+# 1단계 청킹 비교. 검색기를 고정하고 청킹만 바꾼다.
+# 검색기는 2단계에서 고른 걸로 바꿔 다시 돌려도 좋다(청킹 순위가 검색기에 따라 바뀌는지 확인).
+name: s1_sentence
+laws: data/laws.jsonl
+qa: data/qa.jsonl
+chunker: {name: sentence, params: {max_chars: 500, overlap_sents: 1}}
+retriever: {name: bm25, params: {tokenizer: bigram}}

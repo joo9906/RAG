@@ -1,0 +1,7 @@
+# 의존성 없이 돌아가는 샘플 실험 (가상 법령 1개, 질문 8개). 설치 확인용.
+name: sample_fixed_bm25
+laws: data/sample/laws.jsonl
+qa: data/sample/qa.jsonl
+chunker: {name: fixed, params: {size: 150, overlap: 30}}
+retriever: {name: bm25, params: {tokenizer: bigram}}
+ks: [1, 3, 5]

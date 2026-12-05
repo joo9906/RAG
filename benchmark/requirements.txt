@@ -1,0 +1,12 @@
+# 코어 (샘플 실험·BM25·지표·리포트)
+pyyaml>=6
+python-dotenv>=1
+# LLM (질문 생성·답변·심사)
+openai>=1.40
+# dense / semantic / rerank
+numpy>=1.26
+sentence-transformers>=3
+# 한국어 형태소 BM25 (tokenizer: kiwi)
+kiwipiepy>=0.18
+# 테스트
+pytest>=8
